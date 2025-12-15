@@ -16,9 +16,9 @@ I build high-performance simulations and artificial intelligence at the intersec
 *   **Systems:** Linux (Arch/Debian), Git, SFML, CUDA
 
 🔥 **Featured Work**
-*   **[Quantum Systems PINN](Link_to_Repo):** A PyTorch solver for the 3D Schrödinger Equation with **0.008% error** on the ground state for the Hydrogen atom and spectral targeting for higher states.
-*   **[Relativistic Physics Engine](Link_to_Repo):** A C++ simulation engine in 2D handling **5,000+ rigid bodies at 144 FPS**, implementing Quadtree spatial partitioning and Special Relativistic effects.
-*   **[GPT-2 Implementation](Link_to_Repo):** A PyTorch implementation from scratch of the GPT-2 decoder with a custom weight-porting pipeline.
+*   **[Quantum Systems PINN](https://github.com/Jedop/Physics-Informed-Neural-Network-Solver):** A PyTorch solver for the 3D Schrödinger Equation with **0.008% error** on the ground state for the Hydrogen atom and spectral targeting for higher states.
+*   **[Relativistic Physics Engine](https://github.com/Jedop/CPP-Physics-Engine):** A C++ simulation engine in 2D handling **5,000+ rigid bodies at 144 FPS**, implementing Quadtree spatial partitioning and Special Relativistic effects.
+*   **[GPT-2 Implementation](https://github.com/Jedop/GPT2-Architecture-Implementation):** A PyTorch implementation from scratch of the GPT-2 decoder with a custom weight-porting pipeline.
 
 ---
 [LinkedIn](https://www.linkedin.com/in/karthik-nair08/) | [Email](mailto:karthiknair614@gmail.com)
